@@ -1,8 +1,21 @@
+![Gemini Tutor — CONVERSATIONAL WEB CLIENT](docs/portfolio/cover.svg)
+
 # Gemini Tutor | React Client
 
-**React · Framer Motion · Create React App**
+`React` &nbsp; `Framer Motion` &nbsp; `Create React App`
 
 A conversational tutor interface that submits questions to a separate HTTP API. The client presents conversation history, a loading state, keyboard-accessible controls and safe connectivity feedback.
+
+[Run locally](#run-locally) · [Source](#source) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Web client | What to explore |
+| :--- | :--- |
+| **Conversation history** | Configurable API |
+| **Request feedback** | See the implementation and project-specific notes below. |
 
 ## Run locally
 
@@ -24,4 +37,6 @@ The client requires a backend that accepts a POST body of `{"question":"..."}` a
 
 The separate tutor service is not included here. AI responses should be verified before relying on them.
 
-[Back to engineering portfolio](https://github.com/regvedpande)
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
