@@ -2,6 +2,8 @@
 
 # Gemini Tutor | React Client
 
+[![CI checks](https://github.com/regvedpande/frontend/actions/workflows/ci-checks.yml/badge.svg)](https://github.com/regvedpande/frontend/actions/workflows/ci-checks.yml)
+
 `React` &nbsp; `Framer Motion` &nbsp; `Create React App`
 
 A conversational tutor interface that submits questions to a separate HTTP API. The client presents conversation history, a loading state, keyboard-accessible controls and safe connectivity feedback.
